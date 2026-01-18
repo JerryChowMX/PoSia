@@ -1,0 +1,84 @@
+/* ==========================================================================
+   GLOBAL STYLES
+   ========================================================================== */
+
+/* Fonts */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Variables - Dark Mode Default */
+:root {
+    /* Colors - Dark */
+    --color-bg: #0E1519;
+    --color-text: #E6ECEF;
+    --color-text-secondary: #9FB0B8;
+    --color-primary: #1F7A68;
+    --color-primary-hover: #238A75;
+    --color-border: rgba(255, 255, 255, 0.1);
+
+    /* Accent Colors - Bright greens for highlights */
+    --color-accent: #4ADE80;
+    --color-accent-light: #6EE7B7;
+    --color-accent-teal: #2DD4BF;
+    --color-accent-dark: #00382E;
+
+    /* Surface Colors */
+    --color-surface: #131B20;
+    --color-surface-elevated: #1A2A2A;
+    --color-surface-hover: rgba(255, 255, 255, 0.06);
+
+    /* Glass - Dark */
+    --glass-bg: rgba(14, 21, 26, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-blur: 12px;
+
+    /* Spacing */
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 48px;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-glow: 0 0 20px rgba(45, 212, 191, 0.2);
+    --shadow-glow-hover: 0 0 30px rgba(45, 212, 191, 0.4);
+}
+
+/* Base */
+html {
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: 'Satoshi', 'Inter', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    min-height: 100vh;
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font: inherit;
+}

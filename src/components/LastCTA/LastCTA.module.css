@@ -1,0 +1,232 @@
+/* Section Container */
+.section {
+    padding: 80px 24px;
+    background-color: var(--color-bg);
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Header Text */
+.eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 16px;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+    line-height: 1.1;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+}
+
+.highlight {
+    background: linear-gradient(120deg, var(--color-accent-light) 0%, var(--color-accent-teal) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 48px;
+    line-height: 1.5;
+}
+
+/* Steps Section */
+.steps {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 32px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 24px;
+    padding: 28px;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    text-align: left;
+}
+
+.stepIcon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: rgba(31, 122, 104, 0.15);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stepIconInner {
+    color: var(--color-accent);
+    width: 24px;
+    height: 24px;
+}
+
+.stepContent {
+    flex: 1;
+    padding-top: 4px;
+}
+
+.stepTitle {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 4px;
+}
+
+.stepDesc {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    line-height: 1.4;
+}
+
+/* Trust Signals Row */
+.trustRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.trustBadge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    padding: 12px 16px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+}
+
+.trustBadgeIcon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    color: var(--color-accent);
+}
+
+/* Example Card */
+.exampleCard {
+    width: 100%;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    padding: 24px;
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.exampleLabel {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 16px;
+}
+
+.exampleLabelIcon {
+    width: 14px;
+    height: 14px;
+}
+
+.exampleTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.exampleHighlight {
+    color: var(--color-accent);
+}
+
+.exampleAction {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+    padding-left: 16px;
+    border-left: 2px solid var(--color-primary);
+}
+
+/* CTA Section */
+.ctaSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.ctaPretext {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 16px;
+}
+
+.ctaButton {
+    width: 100%;
+    background: var(--color-accent-teal);
+    color: var(--color-accent-dark);
+    padding: 20px;
+    border-radius: 999px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    box-shadow: var(--shadow-glow);
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 16px;
+}
+
+.ctaButton:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-glow-hover);
+}
+
+.ctaIcon {
+    width: 20px;
+    height: 20px;
+}
+
+.ctaNote {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    opacity: 0.7;
+    text-align: center;
+    max-width: 300px;
+}
